@@ -1,4 +1,4 @@
-## ❤️‍🔥YANNICKO 𝐕1❤️‍🔥
+## ❤️‍🔥𝐘𝐀𝐍𝐍𝐈𝐂𝐊 𝐕1❤️‍🔥
 
 <p align="center">
   <a href="https://github.com/emmyhenz">
