@@ -1,4 +1,4 @@
-## ❤️‍🔥𝐄𝐌𝐌𝐘𝐇𝐄𝐍𝐙 𝐕1❤️‍🔥
+## ❤️‍🔥YANNICKO 𝐕1❤️‍🔥
 
 <p align="center">
   <a href="https://github.com/emmyhenz">
@@ -53,7 +53,7 @@
 
 ## 🚀 Quick Deploy
 
-Deploy EMMYHENZ-V1 to your favorite platform with one click:
+Deploy YANNICKO-V1 to your favorite platform with one click:
 
 ### ☁️ **Cloud Platforms**
 
@@ -154,7 +154,7 @@ Deploy EMMYHENZ-V1 to your favorite platform with one click:
 • .blur - Blur image effect
 ```
 
-### ⚡ **Powered by EMMYHENZ**
+### ⚡ **Powered by YANNICKO**
 
 **Made with ❤️**
 
